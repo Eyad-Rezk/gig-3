@@ -1,0 +1,742 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Seif Mohamed Nader – Intelligent Systems Engineer, Embedded Systems & AI/ML Developer based in Cairo, Egypt." />
+  <meta name="keywords" content="Seif Nader, portfolio, embedded systems, AI, machine learning, Python, C, engineer, Cairo" />
+  <meta name="author" content="Seif Mohamed Nader" />
+  <meta property="og:title" content="Seif Mohamed Nader | Engineer & Developer" />
+  <meta property="og:description" content="Intelligent Systems Engineering student specializing in Embedded Systems, AI/ML, and Deep Learning." />
+  <title>Seif Mohamed Nader | Engineer & Developer</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════ LOADER ═══════════════ -->
+  <div id="loader" aria-hidden="true">
+    <div class="loader-inner">
+      <span class="loader-bracket">{</span>
+      <span class="loader-text" id="loader-text">loading</span>
+      <span class="loader-bracket">}</span>
+    </div>
+    <div class="loader-bar"><div class="loader-fill"></div></div>
+  </div>
+
+  <!-- ═══════════════ NAVBAR ═══════════════ -->
+  <header id="navbar" role="banner">
+    <nav class="nav-container" aria-label="Main navigation">
+      <a href="#hero" class="nav-logo" aria-label="Home">
+        <span class="logo-bracket">&lt;</span>SN<span class="logo-bracket">/&gt;</span>
+      </a>
+
+      <ul class="nav-links" id="nav-links" role="list">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <!-- Dark/Light toggle -->
+        <button id="theme-toggle" class="theme-btn" aria-label="Toggle theme" title="Toggle theme">
+          <i class="fa-solid fa-sun" id="theme-icon"></i>
+        </button>
+        <!-- Hamburger -->
+        <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile overlay -->
+  <div class="mobile-overlay" id="mobile-overlay" aria-hidden="true"></div>
+
+  <main>
+
+    <!-- ═══════════════ HERO ═══════════════ -->
+    <section id="hero" aria-label="Introduction">
+      <!-- Animated background grid -->
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="hero-orbs" aria-hidden="true">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+      </div>
+
+      <div class="hero-content">
+        <p class="hero-eyebrow" data-reveal>
+          <span class="mono-tag">&lt;engineer /&gt;</span>
+        </p>
+        <h1 class="hero-name" data-reveal>
+          <span class="name-first">Seif</span>
+          <span class="name-last">Nader</span>
+        </h1>
+        <div class="hero-typing" data-reveal aria-live="polite">
+          <span class="typing-prefix">I build </span>
+          <span class="typed-text" id="typed-text"></span>
+          <span class="cursor" aria-hidden="true">|</span>
+        </div>
+        <p class="hero-bio" data-reveal>
+          Intelligent Systems Engineering student at Helwan National University, Cairo — 
+          specializing in Embedded Systems, AI/ML, and real-time software.
+        </p>
+        <div class="hero-cta" data-reveal>
+          <a href="#projects" class="btn btn-primary">
+            <span>View Work</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <a href="SeifNader_CV_2025.pdf" download class="btn btn-outline">
+            <i class="fa-solid fa-download"></i>
+            <span>Download CV</span>
+          </a>
+        </div>
+        <div class="hero-socials" data-reveal>
+          <a href="https://linkedin.com/in/seif-nader-121084314" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
+          <a href="mailto:naderrjr4@gmail.com" aria-label="Email">
+            <i class="fa-solid fa-envelope"></i>
+          </a>
+          <a href="tel:+201144380919" aria-label="Phone">
+            <i class="fa-solid fa-phone"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Scroll hint -->
+      <div class="scroll-hint" aria-label="Scroll down">
+        <div class="scroll-line"></div>
+        <span>scroll</span>
+      </div>
+    </section>
+
+    <!-- ═══════════════ ABOUT ═══════════════ -->
+    <section id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-label" data-reveal>
+          <span class="mono-tag">01 /</span> about
+        </div>
+        <div class="about-grid">
+          <div class="about-visual" data-reveal>
+            <div class="about-avatar-wrap">
+              <div class="about-avatar">
+                <div class="avatar-initials">SN</div>
+                <div class="avatar-ring ring-1"></div>
+                <div class="avatar-ring ring-2"></div>
+              </div>
+              <div class="about-badge">
+                <i class="fa-solid fa-location-dot"></i> Cairo, Egypt
+              </div>
+            </div>
+            <div class="about-stats">
+              <div class="stat-card">
+                <span class="stat-num">2+</span>
+                <span class="stat-label">Years of Study</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">5+</span>
+                <span class="stat-label">Projects Built</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-num">4</span>
+                <span class="stat-label">Training Programs</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-text" data-reveal>
+            <h2 id="about-heading" class="section-title">About Me</h2>
+            <p>
+              I'm <strong>Seif Mohamed Nader</strong>, an engineering student in the 
+              <strong>Intelligent Systems Department</strong> at Helwan National University, 
+              graduating February 2027. My work bridges two worlds I'm passionate about — 
+              the precision of <strong>embedded hardware</strong> and the intelligence of 
+              <strong>machine learning models</strong>.
+            </p>
+            <p>
+              From programming Atmega32 microcontrollers in Embedded C to training deep 
+              learning models with TensorFlow, I thrive at the intersection of hardware and AI. 
+              I've interned at the <strong>National Telecommunication Institute</strong>, 
+              contributed to IEEE student branches, and built projects ranging from electronic 
+              safes to face recognition systems.
+            </p>
+            <p>
+              Currently exploring opportunities in <strong>Embedded Systems, AI/ML engineering</strong>, 
+              and software development — open to freelance projects and internships.
+            </p>
+            <div class="about-tags">
+              <span class="tag">Embedded Systems</span>
+              <span class="tag">Machine Learning</span>
+              <span class="tag">Deep Learning</span>
+              <span class="tag">Python</span>
+              <span class="tag">C/C++</span>
+              <span class="tag">RTOS</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════ SKILLS ═══════════════ -->
+    <section id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-label" data-reveal>
+          <span class="mono-tag">02 /</span> skills
+        </div>
+        <h2 id="skills-heading" class="section-title" data-reveal>Technical Stack</h2>
+
+        <div class="skills-grid">
+
+          <!-- Category: Languages -->
+          <div class="skill-category" data-reveal>
+            <div class="skill-cat-header">
+              <i class="fa-solid fa-code"></i>
+              <h3>Languages</h3>
+            </div>
+            <div class="skill-bars">
+              <div class="skill-item" data-level="85">
+                <div class="skill-meta"><span>Python</span><span class="skill-pct">85%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+              </div>
+              <div class="skill-item" data-level="80">
+                <div class="skill-meta"><span>C / C++</span><span class="skill-pct">80%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+              </div>
+              <div class="skill-item" data-level="70">
+                <div class="skill-meta"><span>Embedded C</span><span class="skill-pct">70%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+              </div>
+              <div class="skill-item" data-level="60">
+                <div class="skill-meta"><span>Java</span><span class="skill-pct">60%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="60"></div></div>
+              </div>
+              <div class="skill-item" data-level="55">
+                <div class="skill-meta"><span>SQL</span><span class="skill-pct">55%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="55"></div></div>
+              </div>
+              <div class="skill-item" data-level="60">
+                <div class="skill-meta"><span>MATLAB</span><span class="skill-pct">60%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="60"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category: AI/ML -->
+          <div class="skill-category" data-reveal>
+            <div class="skill-cat-header">
+              <i class="fa-solid fa-brain"></i>
+              <h3>AI / Machine Learning</h3>
+            </div>
+            <div class="skill-bars">
+              <div class="skill-item" data-level="80">
+                <div class="skill-meta"><span>Scikit-learn</span><span class="skill-pct">80%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+              </div>
+              <div class="skill-item" data-level="75">
+                <div class="skill-meta"><span>TensorFlow / Keras</span><span class="skill-pct">75%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+              </div>
+              <div class="skill-item" data-level="70">
+                <div class="skill-meta"><span>OpenCV</span><span class="skill-pct">70%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+              </div>
+              <div class="skill-item" data-level="72">
+                <div class="skill-meta"><span>Deep Learning</span><span class="skill-pct">72%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="72"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category: Embedded -->
+          <div class="skill-category" data-reveal>
+            <div class="skill-cat-header">
+              <i class="fa-solid fa-microchip"></i>
+              <h3>Embedded Systems</h3>
+            </div>
+            <div class="skill-bars">
+              <div class="skill-item" data-level="75">
+                <div class="skill-meta"><span>Atmega32 / AVR</span><span class="skill-pct">75%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+              </div>
+              <div class="skill-item" data-level="70">
+                <div class="skill-meta"><span>GPIO / UART / I2C</span><span class="skill-pct">70%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+              </div>
+              <div class="skill-item" data-level="65">
+                <div class="skill-meta"><span>RTOS</span><span class="skill-pct">65%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="65"></div></div>
+              </div>
+              <div class="skill-item" data-level="72">
+                <div class="skill-meta"><span>Proteus Simulator</span><span class="skill-pct">72%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="72"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category: Tools -->
+          <div class="skill-category" data-reveal>
+            <div class="skill-cat-header">
+              <i class="fa-solid fa-screwdriver-wrench"></i>
+              <h3>Tools & Misc</h3>
+            </div>
+            <div class="skills-tags-wrap">
+              <span class="skill-tag"><i class="fa-brands fa-python"></i> NumPy / Pandas</span>
+              <span class="skill-tag"><i class="fa-solid fa-database"></i> Data Structures</span>
+              <span class="skill-tag"><i class="fa-solid fa-bolt"></i> Power Electronics</span>
+              <span class="skill-tag"><i class="fa-brands fa-microsoft"></i> MS Office</span>
+              <span class="skill-tag"><i class="fa-solid fa-face-smile"></i> Face Recognition</span>
+              <span class="skill-tag"><i class="fa-solid fa-wave-square"></i> Simulink</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════ EXPERIENCE ═══════════════ -->
+    <section id="experience" aria-labelledby="exp-heading">
+      <div class="container">
+        <div class="section-label" data-reveal>
+          <span class="mono-tag">03 /</span> experience
+        </div>
+        <h2 id="exp-heading" class="section-title" data-reveal>Work & Training</h2>
+
+        <div class="timeline">
+
+          <!-- NTI Internship -->
+          <div class="timeline-item" data-reveal>
+            <div class="timeline-dot">
+              <i class="fa-solid fa-briefcase"></i>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-role">AI / ML & Deep Learning Intern</h3>
+                  <p class="timeline-company">
+                    <i class="fa-solid fa-building"></i>
+                    National Telecommunication Institute (NTI)
+                  </p>
+                </div>
+                <span class="timeline-date">Jul 2025 – Aug 2025</span>
+              </div>
+              <div class="timeline-tech">
+                <span class="tech-chip">Python</span>
+                <span class="tech-chip">TensorFlow</span>
+                <span class="tech-chip">Keras</span>
+                <span class="tech-chip">Scikit-learn</span>
+              </div>
+              <ul class="timeline-list">
+                <li>Built and trained ML models using Python, Scikit-learn, and TensorFlow.</li>
+                <li>Gained hands-on experience in data preprocessing, feature selection, and model evaluation.</li>
+                <li>Implemented basic deep learning models using Keras and explored neural network architectures.</li>
+                <li>Contributed to a mini-project focused on image classification and predictive analytics.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Embedded Systems Training -->
+          <div class="timeline-item" data-reveal>
+            <div class="timeline-dot">
+              <i class="fa-solid fa-microchip"></i>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-role">Embedded Systems Training Course</h3>
+                  <p class="timeline-company">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                    Professional Training Program
+                  </p>
+                </div>
+                <span class="timeline-date">Oct 2024 – May 2025</span>
+              </div>
+              <div class="timeline-tech">
+                <span class="tech-chip">Embedded C</span>
+                <span class="tech-chip">RTOS</span>
+                <span class="tech-chip">Data Structures</span>
+                <span class="tech-chip">GPIO/UART/I2C</span>
+              </div>
+              <ul class="timeline-list">
+                <li>Studied Embedded C for microcontroller programming and interfaced GPIO, UART, and I2C.</li>
+                <li>Covered RTOS fundamentals: tasks, scheduling, semaphores, and real-time concepts.</li>
+                <li>Applied Data Structures in embedded applications and built sensor/actuator projects.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- IEEE Cairo -->
+          <div class="timeline-item" data-reveal>
+            <div class="timeline-dot">
+              <i class="fa-solid fa-bolt"></i>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-role">Student Activity Member – Machine Learning</h3>
+                  <p class="timeline-company">
+                    <i class="fa-solid fa-network-wired"></i>
+                    IEEE Cairo University Branch
+                  </p>
+                </div>
+                <span class="timeline-date">Apr 2025 – May 2025</span>
+              </div>
+              <div class="timeline-tech">
+                <span class="tech-chip">MATLAB</span>
+                <span class="tech-chip">Simulink</span>
+                <span class="tech-chip">Power Electronics</span>
+              </div>
+              <ul class="timeline-list">
+                <li>Attended workshops on power electronics components and systems.</li>
+                <li>Participated in practical applications involving voltage control and conversion circuits.</li>
+                <li>Collaborated on an educational project using electrical simulation tools.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- IEEE Helwan -->
+          <div class="timeline-item" data-reveal>
+            <div class="timeline-dot">
+              <i class="fa-solid fa-robot"></i>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-role">Student Activity Member – Machine Learning</h3>
+                  <p class="timeline-company">
+                    <i class="fa-solid fa-network-wired"></i>
+                    IEEE ComSoc Helwan Branch
+                  </p>
+                </div>
+                <span class="timeline-date">Feb 2025 – Mar 2025</span>
+              </div>
+              <div class="timeline-tech">
+                <span class="tech-chip">Python</span>
+                <span class="tech-chip">Scikit-learn</span>
+                <span class="tech-chip">Machine Learning</span>
+              </div>
+              <ul class="timeline-list">
+                <li>Participated in workshops on Machine Learning fundamentals.</li>
+                <li>Worked on a hands-on training project using Python and Scikit-learn.</li>
+                <li>Collaborated with a team to solve data analysis problems.</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════ PROJECTS ═══════════════ -->
+    <section id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-label" data-reveal>
+          <span class="mono-tag">04 /</span> projects
+        </div>
+        <h2 id="projects-heading" class="section-title" data-reveal>Featured Projects</h2>
+
+        <!-- Filter buttons -->
+        <div class="project-filters" data-reveal role="group" aria-label="Filter projects">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="embedded">Embedded</button>
+          <button class="filter-btn" data-filter="ai">AI / ML</button>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+
+          <!-- Project 1: Electronic Safe -->
+          <article class="project-card" data-category="embedded" data-reveal>
+            <div class="project-card-glow"></div>
+            <div class="project-top">
+              <div class="project-icon-wrap">
+                <i class="fa-solid fa-lock"></i>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-link" aria-label="View code" title="View Code">
+                  <i class="fa-brands fa-github"></i>
+                </a>
+              </div>
+            </div>
+            <div class="project-body">
+              <span class="project-category-badge">Embedded Systems</span>
+              <h3 class="project-title">Electronic Safe System</h3>
+              <p class="project-desc">
+                A password-protected electronic safe programmed in Embedded C on an Atmega32 
+                microcontroller. Features a Keypad + LCD interface, electric lock control, 
+                and real-time feedback — fully simulated in Proteus.
+              </p>
+            </div>
+            <div class="project-footer">
+              <div class="project-stack">
+                <span>Embedded C</span>
+                <span>Atmega32</span>
+                <span>Proteus</span>
+                <span>GPIO</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Face Recognition -->
+          <article class="project-card" data-category="ai" data-reveal>
+            <div class="project-card-glow"></div>
+            <div class="project-top">
+              <div class="project-icon-wrap">
+                <i class="fa-solid fa-face-viewfinder"></i>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-link" aria-label="View code" title="View Code">
+                  <i class="fa-brands fa-github"></i>
+                </a>
+              </div>
+            </div>
+            <div class="project-body">
+              <span class="project-category-badge ai-badge">AI / ML</span>
+              <h3 class="project-title">Face Recognition System</h3>
+              <p class="project-desc">
+                A Python-based system that detects and identifies faces from images using 
+                OpenCV and the Face Recognition library. Features a clean interface for 
+                displaying real-time recognition results and individual identification.
+              </p>
+            </div>
+            <div class="project-footer">
+              <div class="project-stack">
+                <span>Python</span>
+                <span>OpenCV</span>
+                <span>Face Recognition</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: ML Models (NTI) -->
+          <article class="project-card" data-category="ai" data-reveal>
+            <div class="project-card-glow"></div>
+            <div class="project-top">
+              <div class="project-icon-wrap">
+                <i class="fa-solid fa-chart-network"></i>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-link" aria-label="View code" title="View Code">
+                  <i class="fa-brands fa-github"></i>
+                </a>
+              </div>
+            </div>
+            <div class="project-body">
+              <span class="project-category-badge ai-badge">AI / ML</span>
+              <h3 class="project-title">Image Classification & Predictive Analytics</h3>
+              <p class="project-desc">
+                Developed during the NTI internship — built and trained ML and deep learning models 
+                for image classification and predictive analytics using TensorFlow, Keras, and 
+                Scikit-learn with full data preprocessing pipelines.
+              </p>
+            </div>
+            <div class="project-footer">
+              <div class="project-stack">
+                <span>TensorFlow</span>
+                <span>Keras</span>
+                <span>Scikit-learn</span>
+                <span>Python</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════ EDUCATION ═══════════════ -->
+    <section id="education" aria-labelledby="edu-heading">
+      <div class="container">
+        <div class="section-label" data-reveal>
+          <span class="mono-tag">05 /</span> education
+        </div>
+        <h2 id="edu-heading" class="section-title" data-reveal>Education</h2>
+
+        <div class="edu-card" data-reveal>
+          <div class="edu-icon">
+            <i class="fa-solid fa-graduation-cap"></i>
+          </div>
+          <div class="edu-body">
+            <div class="edu-header">
+              <div>
+                <h3 class="edu-degree">Bachelor of Engineering</h3>
+                <p class="edu-major">Intelligent Systems Department</p>
+                <p class="edu-school">
+                  <i class="fa-solid fa-university"></i>
+                  Helwan National University, Cairo, Egypt
+                </p>
+              </div>
+              <div class="edu-meta">
+                <span class="edu-date">
+                  <i class="fa-regular fa-calendar"></i> Expected Feb 2027
+                </span>
+                <span class="edu-grade grade-vg">
+                  <i class="fa-solid fa-star"></i> Very Good
+                </span>
+              </div>
+            </div>
+            <p class="edu-desc">
+              Pursuing a comprehensive engineering education focused on intelligent systems, 
+              covering embedded software, machine learning, signal processing, control systems, 
+              and data structures. Active IEEE member throughout studies.
+            </p>
+            <div class="edu-tags">
+              <span>Intelligent Systems</span>
+              <span>Embedded Software</span>
+              <span>Signal Processing</span>
+              <span>Machine Learning</span>
+              <span>Data Structures</span>
+              <span>Control Systems</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ═══════════════ CONTACT ═══════════════ -->
+    <section id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-label" data-reveal>
+          <span class="mono-tag">06 /</span> contact
+        </div>
+        <h2 id="contact-heading" class="section-title" data-reveal>Get In Touch</h2>
+
+        <div class="contact-grid">
+
+          <div class="contact-left" data-reveal>
+            <p class="contact-intro">
+              I'm currently open to <strong>internships, freelance projects</strong>, and 
+              exciting collaborations. Whether you have an embedded systems challenge or 
+              need an ML solution — let's talk.
+            </p>
+            <div class="contact-info-list">
+              <a href="mailto:naderrjr4@gmail.com" class="contact-info-item">
+                <div class="contact-info-icon"><i class="fa-solid fa-envelope"></i></div>
+                <div>
+                  <span class="contact-info-label">Email</span>
+                  <span class="contact-info-value">naderrjr4@gmail.com</span>
+                </div>
+              </a>
+              <a href="tel:+201144380919" class="contact-info-item">
+                <div class="contact-info-icon"><i class="fa-solid fa-phone"></i></div>
+                <div>
+                  <span class="contact-info-label">Phone</span>
+                  <span class="contact-info-value">+20 11 44380919</span>
+                </div>
+              </a>
+              <a href="https://linkedin.com/in/seif-nader-121084314" target="_blank" rel="noopener" class="contact-info-item">
+                <div class="contact-info-icon"><i class="fa-brands fa-linkedin-in"></i></div>
+                <div>
+                  <span class="contact-info-label">LinkedIn</span>
+                  <span class="contact-info-value">seif-nader-121084314</span>
+                </div>
+              </a>
+              <div class="contact-info-item">
+                <div class="contact-info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                <div>
+                  <span class="contact-info-label">Location</span>
+                  <span class="contact-info-value">Cairo, Egypt</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-right" data-reveal>
+            <form class="contact-form" id="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="cf-name">Name</label>
+                  <input type="text" id="cf-name" name="name" placeholder="Your name" required autocomplete="name" />
+                </div>
+                <div class="form-group">
+                  <label for="cf-email">Email</label>
+                  <input type="email" id="cf-email" name="email" placeholder="your@email.com" required autocomplete="email" />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="cf-subject">Subject</label>
+                <input type="text" id="cf-subject" name="subject" placeholder="What's this about?" />
+              </div>
+              <div class="form-group">
+                <label for="cf-message">Message</label>
+                <textarea id="cf-message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-full">
+                <span>Send Message</span>
+                <i class="fa-solid fa-paper-plane"></i>
+              </button>
+              <p class="form-note" id="form-note" aria-live="polite"></p>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════ FOOTER ═══════════════ -->
+  <footer id="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#hero" class="nav-logo">
+            <span class="logo-bracket">&lt;</span>SN<span class="logo-bracket">/&gt;</span>
+          </a>
+          <p>Intelligent Systems Engineer building at the intersection of hardware and AI.</p>
+        </div>
+        <div class="footer-links-col">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-social-col">
+          <h4>Connect</h4>
+          <div class="footer-socials">
+            <a href="https://linkedin.com/in/seif-nader-121084314" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+            <a href="mailto:naderrjr4@gmail.com" aria-label="Email">
+              <i class="fa-solid fa-envelope"></i>
+            </a>
+            <a href="tel:+201144380919" aria-label="Phone">
+              <i class="fa-solid fa-phone"></i>
+            </a>
+          </div>
+          <a href="SeifNader_CV_2025.pdf" download class="btn btn-outline btn-sm">
+            <i class="fa-solid fa-download"></i> Download CV
+          </a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="year"></span> Seif Mohamed Nader. Crafted with care.</p>
+        <p class="footer-mono">Cairo, Egypt 🇪🇬</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to top -->
+  <button id="scroll-top" class="scroll-top-btn" aria-label="Scroll to top" title="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
